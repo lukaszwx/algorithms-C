@@ -1,12 +1,12 @@
-  # Algorithms C
+# Algorithms in C
 
-Repositório contendo exercícios e algoritmos desenvolvidos em linguagem C durante estudos de lógica de programação e algoritmos.
+Exercícios introdutórios de lógica e programação em C.
 
-## Estrutura
+Projeto de estudo com exercícios sobre habilitação e salário. Compile cada arquivo separadamente com um compilador C.
 
-```bash
-algorithms-C/
-│
-├── algoritmo_cart_motorista.c
-├── algoritmo_salario.c
-└── README.md
+## Execução local
+
+```sh
+cc algoritmo_cart_motorista.c -o habilitacao
+cc algoritmo_salario.c -o salario
+```
